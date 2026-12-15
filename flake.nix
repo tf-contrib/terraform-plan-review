@@ -25,7 +25,7 @@
           inherit version;
           src = pkgs.lib.cleanSource ./.;
           subPackages = [ "cmd/terraform-plan-review" ];
-          vendorHash = "sha256-DkoCiB8Y4wZGhlN1R73Sqzk5wBxn9pXPendOzItFRgo=";
+          vendorHash = "sha256-/Z/vgQVr4j+ozoD0PGjKvtFK5svTtBSoYbGCx4ETSvE=";
           env.CGO_ENABLED = 0;
           ldflags = [
             "-s"
